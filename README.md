@@ -58,6 +58,7 @@ IT Help Desk · IT Support · Desktop Support · Technical Support · IT Operati
 
 ## 🤝 Connect
 
+- **LinkedIn:** [linkedin.com/in/ahmedhanyit](https://www.linkedin.com/in/ahmedhanyit/)
 - **GitHub:** [@ahmed-hanny](https://github.com/ahmed-hanny)
 - **Portfolio:** [View my IT portfolio](https://github.com/ahmed-hanny/ahmed-hany-it-portfolio)
 
